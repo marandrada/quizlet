@@ -1,0 +1,16 @@
+{
+    "files": [],
+    "references": [
+      {
+        "path": "./tsconfig.app.json"
+      },
+    ],
+    "compilerOptions": {
+      "lib": ["es6", "es2017.string"],
+      "baseUrl": ".",
+      "paths": {
+        "@/*": ["./src/*"]
+      }
+    }
+  }
+  
